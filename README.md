@@ -63,7 +63,5 @@ Send packets on channel 6:
 ```bash
 sudo python3 deauth.py -i wlan0mon -b AA:BB:CC:DD:EE:FF --channel 6
 ```
-
-
 MIT
 ```
