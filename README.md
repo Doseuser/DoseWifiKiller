@@ -1,4 +1,4 @@
-```markdown
+
 # WiFi Deauthenticator
 
 Python tool for sending deauthentication frames on WiFi networks. It uses `scapy` and requires a monitor mode interface.
